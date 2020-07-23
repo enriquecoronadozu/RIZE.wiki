@@ -2,7 +2,7 @@
 
 1.- Clone repository:
 
-`https://github.com/enriquecoronadozu/Open-RIZE`
+`https://github.com/enriquecoronadozu/RIZE`
 
 2.- Install the latest version of [node.js](https://nodejs.org/en/)
 
