@@ -22,7 +22,7 @@
 
 5.- Build end-user installers for Windows and OSX using:
 
-`npm build`
+`npm run dist`
 
 
 
