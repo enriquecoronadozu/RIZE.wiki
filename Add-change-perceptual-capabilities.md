@@ -1,4 +1,3 @@
-# How to update perceptual capabilities from python modules
 
 You can use NEP, NEP-ROS-rosbridge or ROS-rosbridge to update the current perceptual state of your robot. For this, it is needed to publish a message using the JavaScript Object Notation (JSON) format.
 
